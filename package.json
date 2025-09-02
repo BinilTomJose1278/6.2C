@@ -1,0 +1,32 @@
+{
+  "name": "blockchain-petshop-dapp",
+  "version": "1.0.0",
+  "description": "A blockchain DApp demonstrating MetaMask and Ganache integration",
+  "main": "truffle-config.js",
+  "scripts": {
+    "dev": "lite-server",
+    "compile": "truffle compile",
+    "migrate": "truffle migrate",
+    "test": "truffle test",
+    "console": "truffle console"
+  },
+  "dependencies": {
+    "truffle": "^5.8.0",
+    "web3": "^1.10.0",
+    "lite-server": "^2.6.1"
+  },
+  "devDependencies": {
+    "@truffle/contract": "^4.6.0"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "ethereum",
+    "metamask",
+    "ganache",
+    "dapp",
+    "truffle"
+  ],
+  "author": "Blockchain Developer",
+  "license": "MIT"
+}
